@@ -1,0 +1,53 @@
+# Raw datasets, downloads and derived data
+data/
+datasets/
+data_process/
+preprocess_meta.json
+*.pkl
+*.pickle
+*.tar
+*.tar.bz2
+*.tar.gz
+*.zip
+*.npy
+*.npz
+*.mat
+*.h5
+*.hdf5
+
+# Checkpoints and local evaluation output
+weights/
+checkpoints/
+*.pt
+*.pth
+# Ship only the reference checkpoint at the repository root.
+!/best_model.pth
+*.ckpt
+*.safetensors
+*.onnx
+eval_results/
+outputs/
+results/
+runs/
+logs/
+*.log
+events.out.tfevents.*
+
+# Python, virtual environments and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+.conda/
+.env
+.env.*
+.idea/
+.vscode/
+.github/modernize/.runtime/
+.DS_Store
+Thumbs.db
